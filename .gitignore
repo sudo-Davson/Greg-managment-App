@@ -1,0 +1,9 @@
+# Ignore runtime/generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+backups/
+closures/
+receipts/
